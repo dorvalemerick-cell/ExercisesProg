@@ -9,13 +9,19 @@ namespace Arrays2D
    {
       public static void Main(string[] args)
       {
+         int[][] matrix = new int[][] {
+            new int[] { 1, 2, 3 },
+            new int[] { 4, 5, 6 },
+            new int[] { 7, 8, 9 }
+         };
+
          // LireMatrix();
          // AdditionnerMatrix();
          // TransposeMatrix();
          // CaluclateSumRow();
          // MultiplyMatrices();
-         AbsoluteSumOfDiagonal();
-
+         // AbsoluteSumOfDiagonal();
+         MultiDimentionnalArray(matrix);
       }
 
 
@@ -147,7 +153,6 @@ namespace Arrays2D
          // We want to multiply the values of a's rows to the value of b's collumns (horizontal x vertical)
          // The itterations go like this: row 0 * collumn 0, 1, 2 | row 1 * collumn 0, 1, 2 | row 2 * collum 0, 1 ,2
 
-
          // Create a matrix
          int[][] a = new int[][] {
            new int[] { 4, 2, 1 },
@@ -227,9 +232,62 @@ namespace Arrays2D
          Console.WriteLine(Math.Abs(primary - secondary));
       }
 
-      public static void MultiDimentionnalArray()
+
+
+      // ####################### MULTI DIMENTIONNAL ARRAY #######################
+      public static int[][] MultiDimentionnalArray(int[][] matrix)
       {
 
+
+
+         int[][] result = new int[matrix.Length][];
+         for (int i = 0; i < matrix.Length; i++)
+         {
+            int top;
+            int bottom;
+            int left;
+            int right;
+
+            int sum = 0;
+
+            result[i] = new int[matrix[i].Length];
+
+            for (int j = 0; j < matrix[i].Length; j++)
+            {
+               // top
+               if (InBounds(matrix, i - 1, j))
+                  top = matrix[i - 1][j];
+               else
+                  top = 0;
+               // bottom
+               if (InBounds(matrix, i + 1, j))
+                  bottom = matrix[i + 1][j];
+               else
+                  bottom = 0;
+               // right
+               if (InBounds(matrix, i, j + 1))
+                  right = matrix[i][j + 1];
+               else
+                  right = 0;
+               // left
+               if (InBounds(matrix, i, j - 1))
+                  left = matrix[i][j - 1];
+               else
+                  left = 0;
+
+               sum = top + bottom + left + right;
+               result[i][j] = sum;
+            }
+         }
+
+         return result;
       }
+      public static bool InBounds(int[][] matrix, int row, int col)
+      {
+         return row >= 0 && row < matrix.Length &&
+                col >= 0 && col < matrix[row].Length;
+      }
+
+
    }
 }
