@@ -27,22 +27,16 @@ namespace Arrays2D
 
 
       /* ####################### READING A MATRIX ####################### */
-      public static void LireMatrix()
+      public static void LireMatrix(int[][] matrix)
       {
-         int[][] Matrix = new int[][] {
-                new int[] { 1, 2, 3 },       // first row --> Matrix[0];
-                new int[] { 1, 2, 3, 4 },    // second row --> Matrix[1];
-                new int[] { 1, 2 }            // third row --> Matrix[2];
-         };
-
          // * in this array, the rows get counted first
-         int rows = Matrix.Length; // The number of nwe objects in Matrix[][]
+         int rows = matrix.Length; // The number of nwe objects in Matrix[][]
          for (int i = 0; i < rows; i++)
          {
-            int collums = Matrix[i].Length; // Returns the num of values in each row (collums)
+            int collums = matrix[i].Length; // Returns the num of values in each row (collums)
             for (int j = 0; j < collums; j++)
             {
-               Console.Write($"{Matrix[i][j]} ");
+               Console.Write($"{matrix[i][j]} ");
             }
             Console.WriteLine();
          }
@@ -234,12 +228,9 @@ namespace Arrays2D
 
 
 
-      // ####################### MULTI DIMENTIONNAL ARRAY #######################
+      /* ####################### MULTI DIMENTIONNAL ARRAY #######################*/
       public static int[][] MultiDimentionnalArray(int[][] matrix)
       {
-
-
-
          int[][] result = new int[matrix.Length][];
          for (int i = 0; i < matrix.Length; i++)
          {
@@ -247,7 +238,6 @@ namespace Arrays2D
             int bottom;
             int left;
             int right;
-
             int sum = 0;
 
             result[i] = new int[matrix[i].Length];
@@ -279,7 +269,6 @@ namespace Arrays2D
                result[i][j] = sum;
             }
          }
-
          return result;
       }
       public static bool InBounds(int[][] matrix, int row, int col)
@@ -287,7 +276,5 @@ namespace Arrays2D
          return row >= 0 && row < matrix.Length &&
                 col >= 0 && col < matrix[row].Length;
       }
-
-
    }
 }
