@@ -223,10 +223,12 @@ namespace Arrays2D
             {
                secondary += a[i][col2];
             }
-
          }
-
          Console.WriteLine(Math.Abs(primary - secondary));
+      }
+
+      public static void MultiDimentionnalArray()
+      {
 
       }
    }
