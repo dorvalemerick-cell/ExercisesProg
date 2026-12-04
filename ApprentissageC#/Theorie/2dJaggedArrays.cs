@@ -3,7 +3,7 @@ using System.Linq.Expressions;
 
 namespace Arrays2D
 {
-// https://www.c-sharpcorner.com/article/jagged-arrays-in-C-Sharp-net?srsltid=AY6E961C_43oSmHGDm-qo5pdg3Sk_cQJ1e5nxBFAX2vfQ0zQ6bIYyV_k
+   // https://www.c-sharpcorner.com/article/jagged-arrays-in-C-Sharp-net?srsltid=AY6E961C_43oSmHGDm-qo5pdg3Sk_cQJ1e5nxBFAX2vfQ0zQ6bIYyV_k
 
    internal class Program
    {
@@ -21,7 +21,8 @@ namespace Arrays2D
          // CaluclateSumRow();
          // MultiplyMatrices();
          // AbsoluteSumOfDiagonal();
-         MultiDimentionnalArray(matrix);
+         // MultiDimentionnalArray(matrix);
+         StringGrid();
       }
 
 

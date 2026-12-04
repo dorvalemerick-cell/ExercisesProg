@@ -28,8 +28,7 @@ namespace MultipleConditions
             Console.WriteLine("Provisionally Accepted");
          else
             Console.WriteLine("Rejected");
-
-
       }
+
    }
 }
