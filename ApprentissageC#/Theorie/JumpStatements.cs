@@ -69,7 +69,7 @@ namespace JumpStatements
             goto exit;
 
          deadEnd:
-            Console.WriteLine("Hit a wall ! Going back to entrance");
+            Console.WriteLine("Hit a wall! Going back to entrance");
             startPosition = 1;
             goto entrance;
 

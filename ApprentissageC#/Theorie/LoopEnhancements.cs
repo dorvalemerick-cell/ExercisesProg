@@ -193,6 +193,7 @@ namespace LoopEnhancement
                originalSum++;
             }
          }
+
          // Refactored
          foreach (int element in numbers)
          {
