@@ -1,0 +1,114 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "theme": "GitHub Dark High Contrast",
+  "icon_theme": "Warm Charmed Icons",
+
+
+  "theme_overrides": {
+    "GitHub Dark High Contrast": {
+      "border.variant": "#00000000",
+      "border": "#00000000",
+      "border.focused": "#00000000",
+      "border.selected": "#00000000",
+      "border.disabled": "#00000000",
+      "scrollbar.thumb.border": "#00000000",
+      "scrollbar.track.border": "#00000000",
+      "title_bar.background": "#010409",
+      "panel.background": "#010409",
+      "panel.focused_border": "#F2F3F4",
+      "editor.gutter.background": "#010409",
+      "players": [
+        {
+          "cursor": "#bd9dff",
+        },
+      ],
+      "syntax": {
+        "comment": {
+          "font_style": "italic",
+        },
+        "comment.doc": {
+          "font_style": "italic",
+        },
+      },
+    },
+  },
+  "title_bar": {
+    "show_onboarding_banner": false,
+    "show_project_items": false,
+    "show_branch_name": false,
+    "show_user_menu": false,
+  },
+  "tab_bar": {
+    "show": false,
+  },
+  "toolbar": {
+    "quick_actions": false,
+  },
+  "status_bar": {
+    "experimental.show": false,
+  },
+  "project_panel": {
+    "default_width": 400,
+    "hide_root": true,
+    "auto_fold_dirs": false,
+    "starts_open": false,
+    "git_status": false,
+    "sticky_scroll": false,
+    "scrollbar": {
+      "show": "never",
+    },
+    "indent_guides": {
+      "show": "never",
+    },
+
+  },
+  "outline_panel": {
+    "default_width": 300,
+    "indent_guides": {
+      "show": "never",
+    },
+  },
+  "file_finder": {
+    "modal_max_width": "xlarge",
+  },
+  "scrollbar": {
+    "show": "never",
+  },
+  "gutter": {
+    "min_line_number_digits": 0,
+    "folds": false,
+    "runnables": false,
+  },
+  "indent_guides": {
+    "enabled": false,
+  },
+  "ui_font_family": "Block Mono",
+  "ui_font_size": 20,
+  "buffer_font_family": "Block Mono Nerd Font",
+  "buffer_font_size": 15,
+  "buffer_line_height": {
+    "custom": 1.9,
+  },
+  "vim_mode": false,
+  "multi_cursor_modifier": "cmd_or_ctrl",
+  "cursor_shape": "block",
+  "cursor_blink": false,
+  "selection_highlight": false,
+  "seed_search_query_from_cursor": "never",
+  "current_line_highlight": "none",
+  "show_whitespaces": "none",
+    "tab_size": 3,
+    "show_completions_on_input": false,
+    "hover_popover_enabled": false,
+
+    "active_pane_modifiers": {
+        "border_size": 0.0
+      }
+}
